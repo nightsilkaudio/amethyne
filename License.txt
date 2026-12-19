@@ -1,0 +1,40 @@
+AMETHYNE FREEWARE LICENSE
+Amethyne Tune, Amethyne Vox, Amethyne Tune Lite and Amethyne Vox Lite
+Version 1.0.0
+Copyright (c) 2026 Amethyne. All rights reserved.
+
+Please read this license before installing. By installing or using the
+software you agree to it.
+
+1. FREE TO USE
+You may install and use the software free of charge, on as many of your
+own computers as you like, for personal and commercial work. Songs,
+recordings, mixes and other audio you make with it belong to you. No
+credit is required.
+
+2. SHARING
+You may share the unmodified installer for free, as long as you do not
+charge for it and keep this license with it. You may not sell, rent or
+lease the software, or bundle it with something that you sell.
+
+3. RESTRICTIONS
+You may not modify the software, claim it as your own work, or remove
+this license or the copyright notices.
+
+4. NO WARRANTY
+The software is provided "as is", without warranty of any kind, express
+or implied, including but not limited to the warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+Back up your projects. In no event shall the authors be liable for any
+claim, damages or other liability, whether in an action of contract,
+tort or otherwise, arising from, out of or in connection with the
+software or its use.
+
+5. THIRD-PARTY COMPONENTS
+The software includes open-source components and fonts that are covered
+by their own licenses. They are listed in "Third-Party Notices.txt",
+which is installed with the software.
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.
+FL Studio is a trademark of Image-Line Software. Amethyne is not
+affiliated with or endorsed by either company.
