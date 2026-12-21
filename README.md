@@ -8,7 +8,9 @@
   <a href="https://nightsilkaudio.github.io/amethyne/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/nightsilkaudio/amethyne/releases">All releases</a>
-  </p>
+  <!-- donate -->&nbsp;·&nbsp;
+  <a href="https://ko-fi.com/nightsilkaudio">Support ♥</a><!-- /donate -->
+</p>
 
 **Amethyne** by **Nightsilk Audio** is a free set of vocal plugins for FL Studio, DaVinci Resolve, Audacity and other programs. It does pitch correction, comes with a complete vocal chain, and includes **Amethyne Voice** for voiceovers. Tune and Vox also come in **Lite** versions made for lower-end computers.
 
@@ -44,6 +46,12 @@ Amethyne isn't code-signed yet, so Windows may show this warning the first time.
 - Windows 10 or 11, 64-bit
 - A 64-bit VST3 host, such as a recent version of FL Studio
 
+<!-- donate -->
+## Support Amethyne
+
+Amethyne is free and always will be. If it helps your music and you'd like to give back, you can leave a tip on **[Ko-fi](https://ko-fi.com/nightsilkaudio)** ♥
+
+<!-- /donate -->
 ## License
 
 Amethyne is freeware. See [License.txt](License.txt) and [Third-Party Notices.txt](Third-Party%20Notices.txt).
