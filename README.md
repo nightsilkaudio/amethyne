@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nightsilkaudio/amethyne/releases/download/v1.0.0/Amethyne-1.0.0-Windows-Setup.exe"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/nightsilkaudio/amethyne/releases/download/v1.1.2/Amethyne-1.1.2-Windows-Setup.exe"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://nightsilkaudio.github.io/amethyne/">Website</a>
   &nbsp;·&nbsp;
@@ -28,7 +28,7 @@ Free for personal and commercial use. No account, no sign-up and no watermark.
 
 ## Install
 
-1. Download **Amethyne-1.0.0-Windows-Setup.exe** from the [latest release](https://github.com/nightsilkaudio/amethyne/releases/latest) and run it.
+1. Download **Amethyne-1.1.2-Windows-Setup.exe** from the [latest release](https://github.com/nightsilkaudio/amethyne/releases/latest) and run it.
 2. Choose **Everything**, **Full versions only** or **Lite versions only**. Amethyne Voice is included in all three.
 3. In FL Studio, open **Options › Manage plugins** and click **Find installed plugins**.
 4. On a vocal track, add **Amethyne Tune** first, then **Amethyne Vox**. For a voiceover, add **Amethyne Voice** in DaVinci Resolve (Fairlight mixer), Audacity (Effect menu) or FL Studio.
